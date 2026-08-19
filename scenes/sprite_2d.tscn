@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cx0m51qvpcegq"]
+
+[ext_resource type="Texture2D" uid="uid://cug7wlfjx4b6f" path="res://Assets/little_ship.png" id="1_0daxb"]
+[ext_resource type="Script" uid="uid://cub5yab3v3bot" path="res://sprite_2d.gd" id="2_h2p1k"]
+
+[node name="Sprite2D" type="Sprite2D" unique_id=2053410894]
+texture_filter = 1
+position = Vector2(615, 291)
+scale = Vector2(1.989525, 1.9767189)
+texture = ExtResource("1_0daxb")
+offset = Vector2(3.95, -5.205)
+script = ExtResource("2_h2p1k")
+
+[node name="Timer" type="Timer" parent="." unique_id=2046889815]
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
